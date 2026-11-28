@@ -1,2 +1,3 @@
 # my-first-project
-ma project
+
+ma project це мій перший проект
